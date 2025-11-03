@@ -6,6 +6,7 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <h1> DEMO </h1>
   <div class="container">
     <h2>Login</h2>
     <form id="loginForm">
@@ -16,6 +17,6 @@
     </form>
   </div>
 
-  <script src="script.js"></script>
+ 
 </body>
 </html>
